@@ -1,0 +1,5 @@
+{
+  "ahmed@nile-tech.com": {"name": "أحمد عبد الوهاب", "dept": "الهندسة", "role": "admin", "leave_balance": 18},
+  "sara@nile-tech.com": {"name": "سارة محمود", "dept": "التسويق", "role": "employee", "leave_balance": 21},
+  "omar@nile-tech.com": {"name": "عمر حسن", "dept": "المالية", "role": "employee", "leave_balance": 12}
+}
